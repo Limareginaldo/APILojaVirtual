@@ -1,0 +1,49 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108"
+    android:width="108dp">
+
+    <!-- Fundo Circular -->
+    <path
+        android:fillColor="#6200EE"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Ícone de Documento/Postagem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,34C36.9,34 36,34.9 36,36V72C36,73.1 36.9,74 38,74H70C71.1,74 72,73.1 72,72V44L62,34H38ZM61,45V35.5L70.5,45H61Z" />
+
+    <!-- Chaves { } representando JSON -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,48c-1.1,0 -2,0.9 -2,2v4c0,1.1 -0.9,2 -2,2c1.1,0 2,0.9 2,2v4c0,1.1 0.9,2 2,2"
+        android:strokeWidth="1"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,48c1.1,0 2,0.9 2,2v4c0,1.1 0.9,2 2,2c-1.1,0 -2,0.9 -2,2v4c0,1.1 -0.9,2 -2,2"
+        android:strokeWidth="1"/>
+
+    <!-- Linhas de Texto Simbolizando o Post -->
+    <path
+        android:fillColor="#6200EE"
+        android:pathData="M42,54h24v2h-24zM42,58h24v2h-24zM42,62h15v2h-15z" />
+
+
+</vector>

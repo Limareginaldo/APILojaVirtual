@@ -6,4 +6,11 @@
     </style>
 
     <style name="Theme.APILojaVirtual" parent="Base.Theme.APILojaVirtual" />
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.APILojaVirtual</item>
+    </style>
 </resources>
