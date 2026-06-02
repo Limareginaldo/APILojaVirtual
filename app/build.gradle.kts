@@ -39,6 +39,9 @@ android {
 }
 
 dependencies {
+
+    implementation(libs.androidx.core.splashscreen)
+
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.fragment.ktx)
     implementation(libs.androidx.navigation.fragment.ktx)
