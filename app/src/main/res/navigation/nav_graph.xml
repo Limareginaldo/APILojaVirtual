@@ -10,11 +10,15 @@
         android:name="com.example.apilojavirtual.ui.lista_produto.ProductListFragment"
         android:label="Products"
         tools:layout="@layout/fragment_product_list">
-
-
-
-
+        <action
+            android:id="@+id/action_productListFragment_to_productDetailFragment"
+            app:destination="@id/product_detail_fragment" />
     </fragment>
+    <fragment
+        android:id="@+id/product_detail_fragment"
+        android:name="com.example.apilojavirtual.ui.lista_detail_produto.ProductDetailFragment"
+        android:label="Product Detail"
+        tools:layout="@layout/fragment_product_detail"/>
     <argument
         android:name="productId"
         app:argType="integer"/>
