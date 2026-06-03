@@ -15,5 +15,8 @@
 
 
     </fragment>
+    <argument
+        android:name="productId"
+        app:argType="integer"/>
 
 </navigation>
