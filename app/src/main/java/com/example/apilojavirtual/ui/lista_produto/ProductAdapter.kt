@@ -9,7 +9,7 @@ import com.example.apilojavirtual.databinding.ItemProductBinding
 import com.example.apilojavirtual.domain.model.Product
 
 class ProductAdapter(
-
+    private val onProductClick: (Product) -> Unit
 ) : androidx.recyclerview.widget.ListAdapter<Product, ProductAdapter.ProductViewHolder>(ChamadaDifProduto()) {
     override fun onCreateViewHolder(
         parent: ViewGroup,
@@ -20,7 +20,7 @@ class ProductAdapter(
           from(parent
               .context)
           ,parent,false)
-        return ProductViewHolder(binding)//onProductClick
+        return ProductViewHolder(binding,onProductClick)
     }
 
     override fun onBindViewHolder(
@@ -31,7 +31,8 @@ class ProductAdapter(
     }
 
     class ProductViewHolder(
-        private val binding: ItemProductBinding
+        private val binding: ItemProductBinding,
+        private val onProductClick: (Product) -> Unit
     ): RecyclerView.ViewHolder(binding.root){
         fun bind(product: Product){
             binding.textTitle.text = product.title
@@ -39,6 +40,10 @@ class ProductAdapter(
             Glide.with(binding.root.context)
                 .load(product.thumbnail)
                 .into(binding.imageMiniatura)
+
+            binding.root.setOnClickListener {
+                onProductClick(product)
+            }
         }
     }
 
